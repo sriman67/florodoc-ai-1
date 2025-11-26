@@ -1,0 +1,7 @@
+{
+  "name": "FloraGuard - Plant Disease AI",
+  "description": "An intelligent plant disease detection system powered by Gemini AI. Upload a photo of a leaf or plant to instantly identify diseases and receive expert treatment recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
